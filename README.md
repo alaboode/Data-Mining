@@ -134,13 +134,14 @@ Data-Mining/
 **Project Supervisor:** Dr. AlaaDdin Al-Shidaifat
 
 ## Live Dashboard
-Open the interactive dashboard here: [Jordan Crime Analysis Dashboard]((https://data-mining-jlwgua3spykht6ywrdy9ke.streamlit.app/))
+Open the interactive dashboard here: [Jordan Crime Analysis Dashboard](https://data-mining-jlwgua3spykht6ywrdy9ke.streamlit.app/)
 
 ## How to Run Locally
-bash
+```bash
 git clone [https://github.com/alaboode/Data-Mining.git](https://github.com/alaboode/Data-Mining.git)
 cd Data-Mining
 pip install -r requirements.txt
 streamlit run dashboard/app.py
+```
 
 

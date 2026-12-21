@@ -143,5 +143,12 @@ cd Data-Mining
 pip install -r requirements.txt
 streamlit run dashboard/app.py
 ```
+## Dataset Source
 
+The dataset used in this project is documented in:
+
+[Data Source Documentation](Data/SOURCE.md)
+
+The original data publisher and source document are identified
+in the source documentation.
 
